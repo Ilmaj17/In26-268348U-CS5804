@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Dataset
+data/raw/
+data/processed/
+
+# Model artifacts and registry
+ml/artifacts/
+ml/registry/
+
+# Python testing
+.pytest_cache/
+.coverage

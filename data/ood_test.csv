@@ -1,0 +1,21 @@
+message,expected_intent
+"Where is my order?",track_order
+"Can you track my order?",track_order
+"Please tell me the current status of my shipment.",track_order
+"Has my package been dispatched yet?",track_order
+"I need an update about my purchase.",track_order
+"When will my package arrive?",delivery_period
+"How many days until my order gets delivered?",delivery_period
+"Can you tell me the expected delivery date?",delivery_period
+"When should I expect my parcel?",delivery_period
+"How long does shipping usually take?",delivery_period
+"Has my refund been processed?",track_refund
+"Can you check the status of my refund?",track_refund
+"When will I receive my reimbursement?",track_refund
+"Is my money being returned?",track_refund
+"I am still waiting for my refund.",track_refund
+"I forgot my password and cannot sign in.",recover_password
+"I cannot log into my account.",recover_password
+"How can I regain access to my account?",recover_password
+"I am locked out of my account.",recover_password
+"Can you help me reset my login password?",recover_password

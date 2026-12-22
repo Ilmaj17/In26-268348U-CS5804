@@ -1,0 +1,4 @@
+{"ticket_id": "SYN-0001", "message": "Hi, my name is Alex Example. Please check the refund for order ORD-TEST-1001. You can email me at alex.example@example.test.", "expected_intent": "track_refund", "pii_expected": ["Alex Example", "alex.example@example.test", "ORD-TEST-1001"]}
+{"ticket_id": "SYN-0002", "message": "My fictional phone number is +1-202-555-0147. I cannot sign in to my account.", "expected_intent": "switch_account", "pii_expected": ["+1-202-555-0147"]}
+{"ticket_id": "SYN-0003", "message": "Please explain the delivery options for order ORD-TEST-1002.", "expected_intent": "delivery_options", "pii_expected": ["ORD-TEST-1002"]}
+{"ticket_id": "SYN-0004", "message": "I want to complain about a delayed refund. Contact Jamie Sample at jamie.sample@example.test.", "expected_intent": "complaint", "pii_expected": ["Jamie Sample", "jamie.sample@example.test"]}

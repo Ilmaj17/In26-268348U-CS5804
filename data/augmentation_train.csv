@@ -1,0 +1,42 @@
+
+instruction,intent
+"Can you tell me where my parcel is right now?",track_order
+"Please help me follow the progress of my order.",track_order
+"I have not received any update about my purchase.",track_order
+"Can I see the latest location of my package?",track_order
+"Has my online order left the warehouse?",track_order
+"Could you check the progress of my shipment?",track_order
+"I want to know what is happening with my order.",track_order
+"Is my package currently in transit?",track_order
+"Please provide an update on my delivery tracking.",track_order
+"Can you find out where my purchased item is?",track_order
+"How much longer until my parcel reaches me?",delivery_period
+"What date is my package expected to arrive?",delivery_period
+"Could you estimate the arrival date of my purchase?",delivery_period
+"When can I expect the courier to deliver my item?",delivery_period
+"How long will delivery take to my address?",delivery_period
+"Is my package arriving today or tomorrow?",delivery_period
+"Please tell me the estimated shipping time.",delivery_period
+"What is the expected date for receiving my order?",delivery_period
+"How many more days do I need to wait for delivery?",delivery_period
+"When is the courier likely to reach my location?",delivery_period
+"Why has my refund not reached my bank account?",track_refund
+"Can you check whether my money has been refunded?",track_refund
+"I need an update on my returned payment.",track_refund
+"Has the refund transaction been completed?",track_refund
+"Where is the money that was supposed to be returned?",track_refund
+"Please check the progress of my refund request.",track_refund
+"I have not received the money from my cancellation.",track_refund
+"Can you confirm if my reimbursement is complete?",track_refund
+"What is happening with the refund I requested?",track_refund
+"Is my refund still being processed?",track_refund
+"I cannot access my account because I forgot the password.",recover_password
+"How do I get back into my account?",recover_password
+"My login credentials are not working.",recover_password
+"I need to create a new password to sign in.",recover_password
+"Please help me unlock my user account.",recover_password
+"I lost access to my account.",recover_password
+"Where can I reset my account password?",recover_password
+"My account login keeps failing.",recover_password
+"I am unable to sign in to my profile.",recover_password
+"How can I restore access to my user profile?",recover_password

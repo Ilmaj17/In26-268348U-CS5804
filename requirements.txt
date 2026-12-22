@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+scikit-learn
+pandas
+numpy
+datasets
+huggingface_hub
+joblib
+python-dotenv
+google-genai
+pytest
+httpx
+fastapi
+uvicorn[standard]
