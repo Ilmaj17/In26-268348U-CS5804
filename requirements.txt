@@ -1,14 +1,25 @@
+
+# API framework
 fastapi
 uvicorn[standard]
+
+# Machine learning and data processing
 scikit-learn
 pandas
 numpy
+joblib
+
+# Dataset download
 datasets
 huggingface_hub
-joblib
+
+# Configuration
 python-dotenv
+
+# Foundation model integration
 google-genai
+
+# Testing
 pytest
 httpx
-fastapi
-uvicorn[standard]
+
