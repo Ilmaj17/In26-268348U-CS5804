@@ -59,6 +59,36 @@ def main():
         subset=["instruction", "intent"]
     )
 
+    # Load additional natural-language training examples
+    augmentation_path = (
+        PROJECT_ROOT / "data" / "augmentation_train.csv"
+    )
+
+    if augmentation_path.exists():
+
+        augmentation_df = pd.read_csv(augmentation_path)
+
+        augmentation_df = augmentation_df[
+            ["instruction", "intent"]
+        ].dropna()
+
+        # Combine original and additional training data
+        df = pd.concat(
+            [df, augmentation_df],
+            ignore_index=True
+        )
+
+        df = df.drop_duplicates(
+            subset=["instruction", "intent"]
+        )
+
+        print(
+            f"Additional training examples: "
+            f"{len(augmentation_df)}"
+        )
+
+    print(f"Total training dataset records: {len(df)}")
+
     print(f"Usable records: {len(df)}")
     print(f"Number of intents: {df['intent'].nunique()}")
 
