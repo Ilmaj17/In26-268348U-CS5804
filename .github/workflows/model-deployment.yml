@@ -10,7 +10,7 @@ on:
       model_version:
         description: "Approved model version"
         required: true
-        default: "v1"
+        default: "v2"
 
 permissions:
   contents: read
