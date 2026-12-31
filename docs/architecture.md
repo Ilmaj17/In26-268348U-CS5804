@@ -1,21 +1,33 @@
-# Architecture (planned)
+# System Architecture
 
 ```mermaid
+
 flowchart TD
-    A[Customer support ticket] --> B[FastAPI application]
-    B --> C[Bearer-token authentication]
-    C --> D[Custom ML classifier]
-    D --> E[Intent and category]
-    E --> F[PII redaction]
-    F --> G[Managed Gemini API]
-    G --> H[Output schema and safety validation]
-    H --> I[Human support agent review]
-    J[Public Bitext dataset] --> K[GitHub Actions training pipeline]
-    K --> L[Evaluation gate]
-    L -->|Pass| M[Versioned model registry]
-    L -->|Fail| N[Block registration and deployment]
-    M --> O[Separate deployment workflow]
-    O --> P[Render Web Service]
+    A[Customer Support Client] --> B[Render Hosted FastAPI Application]
+    B --> C[X-API-Key Authentication]
+
+    C --> D{API Endpoint}
+
+    D -->|POST /predict| E[TF-IDF + Logistic Regression]
+    E --> F[Predicted Intent and Confidence]
+
+    D -->|POST /generate-response| G[PII Masking]
+    G --> H[Google Gemini Managed API]
+    H --> I[Output Validation and Safety Checks]
+    I --> J[Generated Support Response]
+
+    H -->|Service Failure| K[Safe HTTP 503 Response]
+
+    L[Public Bitext Dataset] --> M[GitHub Actions Training Pipeline]
+    M --> N[Model Evaluation]
+    N --> O{Evaluation Gate}
+    O -->|Pass| P[Approved Versioned Model Artifact]
+    O -->|Fail| Q[Reject Model Registration]
+
+    P --> R[Separate Deployment Workflow]
+    R --> S[Approval and Checksum Verification]
+    S --> T[Docker Image in GHCR]
+    T --> B
 ```
 
-This diagram describes the target design, not a claim that all components have already been deployed.
+This diagram represents the implemented system architecture, including the cloud-based ML training and deployment pipeline, authenticated inference API, and managed Gemini integration.
